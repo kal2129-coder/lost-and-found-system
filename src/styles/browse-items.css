@@ -1,0 +1,216 @@
+.cf-browse-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-light);
+}
+
+.browse-page {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 28px 28px 56px;
+}
+
+.browse-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 10px 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.18s var(--ease), box-shadow 0.18s var(--ease);
+}
+
+.browse-search:focus-within {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(22, 166, 161, 0.14);
+}
+
+.browse-search svg {
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.browse-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: var(--text-main);
+  background: transparent;
+}
+
+.browse-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 26px;
+  padding: 18px 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-xs);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 210px;
+  flex: 1;
+}
+
+.browse-filters label,
+.filter-group label {
+  color: var(--navy-dark);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.browse-filters select,
+.filter-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  background: var(--bg-light);
+  color: var(--text-main);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 15.5px;
+  cursor: pointer;
+}
+
+.browse-filters select:focus,
+.filter-group select:focus {
+  outline: none;
+  background: var(--surface);
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(22, 166, 161, 0.14);
+}
+
+.browse-filters select option,
+.filter-group select option {
+  background: #ffffff;
+  color: var(--text-main);
+}
+
+.reset-filter-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 20px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--navy);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: all 0.18s var(--ease);
+}
+
+.reset-filter-button:hover {
+  background: var(--teal);
+}
+
+.browse-results h2 {
+  color: var(--navy-dark);
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.browse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 18px;
+}
+
+.browse-type {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--navy-soft);
+  color: var(--navy);
+}
+
+.browse-type.found {
+  background: var(--success);
+  color: #ffffff;
+}
+
+.browse-type.lost {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.browse-details-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 11px 20px;
+  background: var(--teal);
+  color: #ffffff;
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.18s var(--ease);
+}
+
+.browse-details-btn:hover {
+  background: var(--teal-dark);
+}
+
+.browse-empty {
+  text-align: center;
+  padding: 58px 24px;
+  background: var(--surface);
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+}
+
+.browse-empty svg {
+  color: var(--teal);
+  margin-bottom: 12px;
+}
+
+.browse-empty h3 {
+  color: var(--navy-dark);
+  font-size: 19px;
+  margin: 6px 0;
+}
+
+@media (max-width: 640px) {
+  .browse-page {
+    padding: 20px 16px 40px;
+  }
+
+  .browse-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    min-width: 0;
+  }
+
+  .browse-grid {
+    grid-template-columns: 1fr;
+  }
+}
