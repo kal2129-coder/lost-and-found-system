@@ -1,0 +1,124 @@
+.home-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+.home-nav {
+  padding: 20px 7%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-nav h2 {
+  color: #183b72;
+}
+
+.home-nav div {
+  display: flex;
+  gap: 25px;
+}
+
+.home-nav a {
+  text-decoration: none;
+  color: #475569;
+  font-weight: bold;
+}
+
+.home-hero {
+  padding: 90px 10%;
+  background: #183b72;
+  color: white;
+}
+
+.home-label {
+  color: #a9c6ff;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.home-hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  margin: 20px 0;
+}
+
+.home-hero p {
+  max-width: 600px;
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+.home-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.home-actions a {
+  padding: 14px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-primary {
+  background: #ffffff;
+  color: #183b72;
+}
+
+.home-secondary {
+  border: 1px solid white;
+  color: white;
+}
+
+.home-features {
+  padding: 55px 7%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.home-features article {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.home-features h3 {
+  color: #183b72;
+}
+
+.home-features p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.home-footer {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+}
+
+@media (max-width: 700px) {
+  .home-nav {
+    flex-direction: column;
+  }
+
+  .home-nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero {
+    padding: 60px 7%;
+  }
+}
